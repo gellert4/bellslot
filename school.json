@@ -1,0 +1,86 @@
+{
+  "slots": [
+    "Mon 08:00",
+    "Mon 09:00",
+    "Tue 08:00"
+  ],
+  "rooms": {
+    "Lab": {
+      "capacity": 18,
+      "equipment": [
+        "linux"
+      ]
+    },
+    "Studio": {
+      "capacity": 28,
+      "equipment": [
+        "projector"
+      ]
+    }
+  },
+  "lessons": [
+    {
+      "id": "linux-A",
+      "teacher": "Ada",
+      "cohort": "10A",
+      "size": 16,
+      "needs": [
+        "linux"
+      ],
+      "available": [
+        "Mon 08:00",
+        "Mon 09:00"
+      ]
+    },
+    {
+      "id": "linux-B",
+      "teacher": "Ada",
+      "cohort": "10B",
+      "size": 17,
+      "needs": [
+        "linux"
+      ],
+      "available": [
+        "Mon 08:00"
+      ]
+    },
+    {
+      "id": "web-A",
+      "teacher": "Grace",
+      "cohort": "10A",
+      "size": 16,
+      "needs": [
+        "projector"
+      ],
+      "available": [
+        "Mon 08:00",
+        "Tue 08:00"
+      ]
+    },
+    {
+      "id": "sql-B",
+      "teacher": "Grace",
+      "cohort": "10B",
+      "size": 17,
+      "needs": [
+        "projector"
+      ],
+      "available": [
+        "Mon 09:00",
+        "Tue 08:00"
+      ]
+    },
+    {
+      "id": "project",
+      "teacher": "Ada",
+      "cohort": "11C",
+      "size": 24,
+      "needs": [
+        "projector"
+      ],
+      "available": [
+        "Tue 08:00"
+      ]
+    }
+  ]
+}
